@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-11-29T09:26:27Z",
+ "generatedAt": "2026-11-30T08:57:24Z",
  "title": "Primer",
  "subtitle": "The network state, learned one prize at a time",
  "thesis": {
@@ -1439,7 +1439,7 @@
    "pool": "$1,024",
    "deliverable": "Next up in our interactive book club: Albion's Seed, by David Hackett Fischer. When was America founded?",
    "deadline": "2026-11-16T01:24:23Z",
-   "status": "judging",
+   "status": "closed",
    "series": "Book club"
   },
   {
@@ -6116,7 +6116,7 @@
    1,
    37
   ],
-  "refreshedAt": "2026-11-29T09:26:27Z",
+  "refreshedAt": "2026-11-30T08:57:24Z",
   "note": "Read from public Farcaster protocol nodes. Glosses are Primer's own one-line descriptions, not the authors' words. Unofficial; not affiliated with Farcaster or Network School.",
   "lookups": {
    "1053095": "2026-11-29T09:26:27Z",
