@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T16:38:31Z",
+ "generatedAt": "2026-12-29T22:29:21Z",
  "title": "Primer",
  "subtitle": "The network state, learned one prize at a time",
  "thesis": {
@@ -6109,13 +6109,14 @@
  },
  "provenance": {
   "nodes": [
-   "https://haatz.quilibrium.com"
+   "https://haatz.quilibrium.com",
+   "https://snap.farcaster.xyz:3381"
   ],
   "watchedFids": [
    1,
    37
   ],
-  "refreshedAt": "2026-12-29T16:38:31Z",
+  "refreshedAt": "2026-12-29T22:29:21Z",
   "note": "Read from public Farcaster protocol nodes. Glosses are Primer's own one-line descriptions, not the authors' words. Unofficial; not affiliated with Farcaster or Network School.",
   "lookups": {
    "1053095": "2026-12-29T01:01:38Z",
