@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T08:06:39Z",
+ "generatedAt": "2027-01-02T10:12:17Z",
  "title": "Primer",
  "subtitle": "The network state, learned one prize at a time",
  "thesis": {
@@ -6116,11 +6116,11 @@
    1,
    37
   ],
-  "refreshedAt": "2027-01-01T08:06:39Z",
+  "refreshedAt": "2027-01-02T10:12:17Z",
   "note": "Read from public Farcaster protocol nodes. Glosses are Primer's own one-line descriptions, not the authors' words. Unofficial; not affiliated with Farcaster or Network School.",
   "lookups": {
-   "1053095": "2027-01-01T08:06:39Z",
-   "1063536": "2027-01-01T08:06:39Z"
+   "1053095": "2027-01-02T10:12:17Z",
+   "1063536": "2027-01-02T10:12:17Z"
   }
  }
 }
